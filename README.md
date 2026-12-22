@@ -1,46 +1,66 @@
 ## 👋 Olá, eu sou o Gabriel Borges
 
-🎯 Engenheiro de Software full-stack com 5+ anos de experiência em aplicações web — de sistemas financeiros críticos a plataformas SaaS na área da saúde.  
+🎯 Engenheiro de Software full-stack com 5+ anos de experiência em aplicações web, de sistemas financeiros críticos a plataformas SaaS na área da saúde.  
 🏢 Atualmente na **Phelcom Technologies**, desenvolvendo o **EyerCloud** (gestão de exames oftalmológicos em nuvem) com Vue 3, Sails.js e MongoDB.  
-🎓 Pós-graduando em **Arquitetura de Software** — Anhanguera (out. 2026 → ago. 2027).
+🎓 Pós-graduando em **Arquitetura de Software** na Anhanguera (out. 2026 → ago. 2027).
 
-> Sou curioso por natureza — quando encontro um problema, preciso entender a causa raiz, não apenas resolver o sintoma. Prefiro fazer certo do que refatorar o que foi feito com pressa.
+> Sou curioso por natureza: quando encontro um problema, preciso entender a causa raiz, não apenas resolver o sintoma. Prefiro fazer certo do que refatorar o que foi feito com pressa.
 
 ---
 
 ### 🌟 Em destaque
 
+#### ⚙️ [Operix](https://github.com/bielborgesc/operix)
+
+> Gestão para pequenos negócios de serviço: ordens de serviço, orçamentos, financeiro, estoque e PDV.
+
+Foi um produto em produção e virou código aberto, para quem quer ver um sistema real de ponta a ponta. Multi-empresa, com papéis por usuário e **Clean Architecture** em 4 camadas. O que não pode acontecer duas vezes, como venda, baixa de estoque e pagamento, é garantido no próprio banco.
+
+**Tecnologias:** ASP.NET (.NET 10), EF Core, React 18, PostgreSQL, Docker, GitHub Actions  
+**Status:** 📖 Código aberto, como projeto de estudo
+
+---
+
+#### 👕 [Merchly](https://github.com/bielborgesc/church-merch-manager)
+
+> Pré-venda de camisetas e produtos para igrejas e eventos: pedidos, cobrança pelo WhatsApp com Pix e entrega.
+
+Nasceu de um problema real: a planilha da juventude da igreja, em que o "quanto falta" nunca batia. Feito para o celular e para quem não é acostumado com tecnologia. O saldo sai sempre dos pagamentos, e ninguém digita quanto falta.
+
+**Tecnologias:** NestJS, React 19, TypeScript, PostgreSQL, PWA  
+**Status:** 📖 Código aberto
+
+---
+
 #### 🏥 [MedFlow](https://github.com/bielborgesc/sp-medflow)
 
-> SaaS multi-tenant de gestão para clínicas especializadas — meu laboratório de Arquitetura de Software.
+> SaaS multi-tenant de gestão para clínicas especializadas: meu laboratório de Arquitetura de Software.
 
 Projeto construído junto com a pós-graduação, começando pelo design antes do código: **DDD estratégico** (bounded contexts e linguagem ubíqua), **ADRs** documentando cada decisão (ex.: por que um monólito modular) e roadmap por fases.
 
 **Tecnologias:** NestJS, Vue 3, PostgreSQL, MongoDB, Redis, RabbitMQ  
-**Status:** 📐 Fase 1 — modelagem de domínio e decisões de arquitetura
+**Status:** 📐 Fase 1: modelagem de domínio e decisões de arquitetura
 
 ---
 
 #### 🎄 [Advent of Code](https://github.com/bielborgesc/sp-advent-of-code)
 
-> Soluções diárias do Advent of Code + um CLI gamificado que eu mesmo construí para jogar.
+> Soluções diárias do Advent of Code, mais um CLI gamificado que eu mesmo construí para jogar.
 
 O CLI em Python baixa os enunciados, roda as soluções em TypeScript (Bun), submete respostas com proteções contra penalidade e acompanha XP, níveis e conquistas.
 
 **Tecnologias:** TypeScript, Bun, Python, Rich, pytest  
-**Status:** ⭐ Em andamento — edição 2026
+**Status:** ⭐ Em andamento, edição 2026
 
 ---
 
-### 🔒 Projetos pessoais (repositórios privados)
+### 🔒 Projeto pessoal (repositório privado)
 
-Código disponível sob pedido — é só me chamar.
+Código disponível sob pedido, é só me chamar.
 
 | Projeto | O que é | Stack | Status |
 |---|---|---|---|
-| ⚙️ **Operix** | ERP SaaS para pequenos negócios de serviço: ordens de serviço, financeiro, orçamentos, PDV. Multi-empresa, Clean Architecture em 4 camadas. | ASP.NET, React 18, PostgreSQL, Docker, GitHub Actions | [MVP no ar](https://operix.duckdns.org) · ⏸️ evolução pausada até 2027 |
-| 🐷 **Piggino** | Finanças pessoais: receitas, despesas, parcelas, metas e simulador de rendimentos com API do BACEN. PWA. | ASP.NET 9, React 19, PostgreSQL, .NET Aspire, Docker | [No ar](https://piggino.duckdns.org/) · ⏸️ evolução pausada até 2027 |
-| 👕 **GetsCami** | Pedidos de camisetas para eventos, com relatórios em PDF. Evoluindo para mini e-commerce multi-evento. | React 19, TypeScript, Supabase, TanStack Query | 🚧 Em desenvolvimento |
+| 🐷 **Piggino** | Finanças pessoais e da família: contas, cartões e faturas, parcelas, contas fixas, grupo familiar, veículos e análise dos gastos. A v2 foi reescrita do zero, e os usuários da v1 vieram junto, com os dados. | NestJS, Vue 3, PostgreSQL, Prisma, Python, Docker, GitHub Actions | [No ar](https://piggino.duckdns.org/), v2 lançada em dez. 2026 |
 
 ---
 
@@ -48,6 +68,7 @@ Código disponível sob pedido — é só me chamar.
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="36" height="36" alt="Vue.js" title="Vue.js" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="36" height="36" alt="NestJS" title="NestJS" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" height="36" alt="React" title="React" />&nbsp;
@@ -69,7 +90,7 @@ Código disponível sob pedido — é só me chamar.
 
 * Design Patterns, Clean Architecture e DDD na prática (aplicados no MedFlow)
 * Arquiteturas em nuvem, microsserviços e DevOps
-* APIs e Web Services — padrões e boas práticas
+* APIs e Web Services: padrões e boas práticas
 
 ---
 
@@ -82,6 +103,5 @@ Código disponível sob pedido — é só me chamar.
 
 ### 🌐 Onde me encontrar
 
-[![Portfólio](https://img.shields.io/badge/-Portfólio-%23333?style=for-the-badge&logo=vercel&logoColor=white)](https://bielborgesc.vercel.app)
 [![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielborges565@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%23007AB5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bielborgesc)
