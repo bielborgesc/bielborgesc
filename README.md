@@ -1,7 +1,7 @@
 ## 👋 Olá, eu sou o Gabriel Borges
 
 🎯 Engenheiro de Software full-stack com 5+ anos de experiência em aplicações web, de sistemas financeiros críticos a plataformas SaaS na área da saúde.  
-🏢 Atualmente na **Phelcom Technologies**, desenvolvendo o **EyerCloud** (gestão de exames oftalmológicos em nuvem) com Vue 3, Sails.js e MongoDB.  
+🏢 Atualmente desenvolvedor full-stack na **Phelcom Technologies**.  
 🎓 Pós-graduando em **Arquitetura de Software** na Anhanguera (out. 2026 → ago. 2027).
 
 > Sou curioso por natureza: quando encontro um problema, preciso entender a causa raiz, não apenas resolver o sintoma. Prefiro fazer certo do que refatorar o que foi feito com pressa.
@@ -80,7 +80,7 @@ Código disponível sob pedido, é só me chamar.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git" />
 
 ![](https://img.shields.io/badge/experiência-5%2B%20anos-0d1117?style=flat-square&labelColor=0d1117&color=238636)
-![](https://img.shields.io/badge/stack-Vue%203%20%7C%20Sails.js%20%7C%20Node.js-0d1117?style=flat-square&labelColor=0d1117&color=238636)
+![](https://img.shields.io/badge/stack-Vue%203%20%7C%20NestJS%20%7C%20Node.js-0d1117?style=flat-square&labelColor=0d1117&color=238636)
 ![](https://img.shields.io/badge/deploy-Docker%20%7C%20GitHub%20Actions-0d1117?style=flat-square&labelColor=0d1117&color=238636)
 ![](https://img.shields.io/badge/idiomas-PT%20nativo%20%7C%20EN%20avançado-0d1117?style=flat-square&labelColor=0d1117&color=238636)
 
