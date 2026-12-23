@@ -10,6 +10,17 @@
 
 ### 🌟 Em destaque
 
+#### 🐷 [Piggino](https://github.com/bielborgesc/piggino-public)
+
+> Finanças pessoais e da família: contas, cartões e faturas, parcelas, contas fixas, empréstimo de cartão, veículos e um diagnóstico dos gastos.
+
+Uso todo dia com a minha família. A v2 foi reescrita do zero, e os usuários da v1 vieram junto, com os dados. Cada lançamento é isolado por usuário, o dinheiro nunca passa por ponto flutuante, e o Claude consulta e lança pelo MCP, com chaves de acesso que o próprio usuário cria e revoga.
+
+**Tecnologias:** NestJS, Vue 3, TypeScript, PostgreSQL, Prisma, Python, Docker, GitHub Actions  
+**Status:** 🚀 Em produção desde dez. 2026. O código público é um espelho do repositório de desenvolvimento.
+
+---
+
 #### ⚙️ [Operix](https://github.com/bielborgesc/operix)
 
 > Gestão para pequenos negócios de serviço: ordens de serviço, orçamentos, financeiro, estoque e PDV.
@@ -51,16 +62,6 @@ O CLI em Python baixa os enunciados, roda as soluções em TypeScript (Bun), sub
 
 **Tecnologias:** TypeScript, Bun, Python, Rich, pytest  
 **Status:** ⭐ Em andamento, edição 2026
-
----
-
-### 🔒 Projeto pessoal (repositório privado)
-
-Código disponível sob pedido, é só me chamar.
-
-| Projeto | O que é | Stack | Status |
-|---|---|---|---|
-| 🐷 **Piggino** | Finanças pessoais e da família: contas, cartões e faturas, parcelas, contas fixas, grupo familiar, veículos e análise dos gastos. A v2 foi reescrita do zero, e os usuários da v1 vieram junto, com os dados. | NestJS, Vue 3, PostgreSQL, Prisma, Python, Docker, GitHub Actions | [No ar](https://piggino.duckdns.org/), v2 lançada em dez. 2026 |
 
 ---
 
